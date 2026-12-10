@@ -1,0 +1,86 @@
+name: Interactive Wet Bench (Petri Dish & Community Genome)
+
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: profile-main-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  process-lab-action:
+    if: >-
+      github.event.issue.user.type != 'Bot' &&
+      (contains(github.event.issue.title, '[PETRI]') ||
+       contains(github.event.issue.title, '[GENOME]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Process Petri Dish inoculation
+        id: petri
+        if: contains(github.event.issue.title, '[PETRI]')
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: python scripts/petri_dish.py --inoculate
+
+      - name: Process Community Genome codon submission
+        id: genome
+        if: contains(github.event.issue.title, '[GENOME]')
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: python scripts/community_genome.py --add
+
+      - name: Validate SVGs before committing
+        run: |
+          python -c "import glob, xml.etree.ElementTree as ET; files=glob.glob('assets/generated/*.svg'); [ET.parse(f) for f in files]; print(f'All {len(files)} generated SVGs valid XML')"
+
+      - name: Commit updated bench state & SVGs safely
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/ data/ README.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(interactive): update lab bench from issue [skip ci]"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Reply and close issue
+        uses: actions/github-script@v7
+        env:
+          PETRI_MSG: ${{ steps.petri.outputs.reply_message }}
+          GENOME_MSG: ${{ steps.genome.outputs.reply_message }}
+        with:
+          script: |
+            const parts = [process.env.PETRI_MSG, process.env.GENOME_MSG].filter(Boolean);
+            const msg = parts.length
+              ? parts.join("\n\n")
+              : "Lab bench interaction processed! Refresh the profile README to see the live update.";
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `🔬 **Yahtigin Molecular Lab Bench**\n\n${msg}\n\n_This issue has been processed and automatically closed._`
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: "closed"
+            });

@@ -1,0 +1,29 @@
+{
+  "protein_name": "pCOMM-YAHTIGIN",
+  "entries": [
+    {
+      "codon": "AUG",
+      "user": "Yahtigin",
+      "note": "Translation initiated! Welcome to the lab.",
+      "date": "2026-12-10"
+    },
+    {
+      "codon": "GGC",
+      "user": "Yahtigin",
+      "note": "Flexible glycine hinge for molecular modeling",
+      "date": "2026-12-10"
+    },
+    {
+      "codon": "UAC",
+      "user": "Yahtigin",
+      "note": "Aromatic tyrosine chromophore core",
+      "date": "2026-12-10"
+    },
+    {
+      "codon": "AAA",
+      "user": "Yahtigin",
+      "note": "Positively charged lysine DNA-binding motif",
+      "date": "2026-12-10"
+    }
+  ]
+}
