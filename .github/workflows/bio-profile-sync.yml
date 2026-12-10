@@ -1,0 +1,77 @@
+name: Molecular Biology Profile Sync
+
+on:
+  schedule:
+    # Runs daily at 04:00 UTC
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/**"
+      - ".github/workflows/bio-profile-sync.yml"
+
+concurrency:
+  group: profile-main-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync-lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Rebuild molecular scenes & lab cards on script changes
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: |
+          python scripts/generate_molecular_scenes.py
+          python scripts/generate_lab_cards.py
+
+      - name: Generate live contribution & Central Dogma SVGs
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          python scripts/generate_contribution_bio.py
+          python scripts/generate_lab_stats.py
+
+      - name: Fetch RCSB PDB Molecule of the Month
+        run: python scripts/generate_pdb_motm.py
+
+      - name: Advance Interactive Petri Dish (daily schedule / manual dispatch)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python scripts/petri_dish.py --step
+
+      - name: Refresh Interactive Petri Dish without stepping (on code push)
+        if: github.event_name == 'push'
+        run: python scripts/petri_dish.py --init
+
+      - name: Refresh Community Genome visualization
+        run: python scripts/community_genome.py --init
+
+      - name: Validate all SVGs as well-formed XML
+        run: |
+          python -c "import glob, xml.etree.ElementTree as ET; files=glob.glob('assets/**/*.svg', recursive=True); [ET.parse(f) for f in files]; print(f'All {len(files)} SVGs valid XML')"
+
+      - name: Commit and push live updates safely
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ data/ README.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(lab): sync live bio-telemetry & Petri generation [skip ci]"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

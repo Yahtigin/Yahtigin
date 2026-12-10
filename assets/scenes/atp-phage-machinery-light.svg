@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="ATP Synthase FoF1 and Bacteriophage T4 Bio-Nanomachines">
+  <title>ATP Synthase FoF1 and Bacteriophage T4 Bio-Nanomachines</title>
+  <style>
+
+    .m4c-light-cring {
+      animation: m4c-light-rotc 0.9s linear infinite;
+    }
+    @keyframes m4c-light-rotc {
+      from { transform: translateX(0px); }
+      to   { transform: translateX(12px); }
+    }
+    .m4c-light-f1-pulse {
+      transform-box: view-box;
+      transform-origin: 249px 220px;
+      animation: m4c-light-f1 1.8s ease-in-out infinite;
+    }
+    @keyframes m4c-light-f1 {
+      0%, 100% { transform: scaleX(1); }
+      50%      { transform: scaleX(1.06); }
+    }
+    .m4c-light-atp-out {
+      animation: m4c-light-atp-fly 2.4s ease-out infinite;
+    }
+    @keyframes m4c-light-atp-fly {
+      0%   { transform: translate(0px, 0px) scale(0.7); opacity: 0; }
+      25%  { opacity: 1; }
+      85%  { transform: translate(86px, 16px) scale(1.06); opacity: 1; }
+      100% { transform: translate(106px, 22px) scale(0.8); opacity: 0; }
+    }
+    .m4c-light-sheath {
+      transform-box: view-box;
+      transform-origin: 750px 218px;
+      animation: m4c-light-contract 4.4s ease-in-out infinite;
+    }
+    @keyframes m4c-light-contract {
+      0%, 20%  { transform: scaleY(1); }
+      42%, 78% { transform: scaleY(0.68); }
+      100%     { transform: scaleY(1); }
+    }
+    .m4c-light-phage-drop {
+      animation: m4c-light-head-drop 4.4s ease-in-out infinite;
+    }
+    @keyframes m4c-light-head-drop {
+      0%, 20%  { transform: translateY(0px); }
+      42%, 78% { transform: translateY(21.8px); }
+      100%     { transform: translateY(0px); }
+    }
+    .m4c-light-phage-dna {
+      stroke-dasharray: 165;
+      animation: m4c-light-inject 4.4s ease-in-out infinite;
+    }
+    @keyframes m4c-light-inject {
+      0%, 30%   { stroke-dashoffset: 165; opacity: 0; }
+      42%       { opacity: 1; }
+      76%       { stroke-dashoffset: 0; opacity: 1; }
+      94%, 100% { stroke-dashoffset: 0; opacity: 0; }
+    }
+    
+  </style>
+  <defs>
+    <linearGradient id="m4c-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="m4c-light-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="50%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <filter id="m4c-light-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="m4c-light-softglow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="m4c-light-cring-clip">
+      <rect x="224" y="106" width="61" height="46" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="298" rx="16" fill="url(#m4c-light-bg)" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Top Section Bar -->
+  <text x="28" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#B45309" letter-spacing="1">03C // BIO-NANOMACHINES — FoF1 ATP SYNTHASE &amp; BACTERIOPHAGE T4</text>
+  <text x="972" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#64748B" text-anchor="end">ROTARY CATALYSIS × CONTRACTILE DNA INJECTION</text>
+  <line x1="28" y1="42" x2="972" y2="42" stroke="#CBD5E1" stroke-width="1"/>
+
+  <line x1="500" y1="54" x2="500" y2="284" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <!-- ==================== LEFT CHAMBER: ATP SYNTHASE ==================== -->
+  <text x="28" y="66" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#B45309">FoF1 ATP SYNTHASE</text>
+  <text x="478" y="66" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#0369A1" text-anchor="end">Intermembrane Space (High H+)</text>
+
+  <!-- Phospholipid Bilayer -->
+  <circle cx="36" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="34.4" y1="119" x2="34.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="37.6" y1="119" x2="37.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="36" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="34.4" y1="139" x2="34.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="37.6" y1="139" x2="37.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="48" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="46.4" y1="119" x2="46.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="49.6" y1="119" x2="49.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="48" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="46.4" y1="139" x2="46.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="49.6" y1="139" x2="49.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="60" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="58.4" y1="119" x2="58.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="61.6" y1="119" x2="61.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="60" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="58.4" y1="139" x2="58.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="61.6" y1="139" x2="61.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="72" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="70.4" y1="119" x2="70.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="73.6" y1="119" x2="73.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="72" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="70.4" y1="139" x2="70.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="73.6" y1="139" x2="73.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="84" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="82.4" y1="119" x2="82.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="85.6" y1="119" x2="85.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="84" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="82.4" y1="139" x2="82.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="85.6" y1="139" x2="85.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="96" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="94.4" y1="119" x2="94.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="97.6" y1="119" x2="97.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="96" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="94.4" y1="139" x2="94.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="97.6" y1="139" x2="97.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="108" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="106.4" y1="119" x2="106.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="109.6" y1="119" x2="109.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="108" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="106.4" y1="139" x2="106.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="109.6" y1="139" x2="109.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="120" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="118.4" y1="119" x2="118.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="121.6" y1="119" x2="121.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="120" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="118.4" y1="139" x2="118.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="121.6" y1="139" x2="121.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="132" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="130.4" y1="119" x2="130.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="133.6" y1="119" x2="133.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="132" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="130.4" y1="139" x2="130.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="133.6" y1="139" x2="133.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="144" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="142.4" y1="119" x2="142.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="145.6" y1="119" x2="145.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="144" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="142.4" y1="139" x2="142.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="145.6" y1="139" x2="145.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="156" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="154.4" y1="119" x2="154.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="157.6" y1="119" x2="157.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="156" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="154.4" y1="139" x2="154.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="157.6" y1="139" x2="157.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="168" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="166.4" y1="119" x2="166.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="169.6" y1="119" x2="169.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="168" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="166.4" y1="139" x2="166.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="169.6" y1="139" x2="169.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="180" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="178.4" y1="119" x2="178.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="181.6" y1="119" x2="181.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="180" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="178.4" y1="139" x2="178.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="181.6" y1="139" x2="181.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="192" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="190.4" y1="119" x2="190.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="193.6" y1="119" x2="193.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="192" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="190.4" y1="139" x2="190.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="193.6" y1="139" x2="193.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="300" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="298.4" y1="119" x2="298.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="301.6" y1="119" x2="301.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="300" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="298.4" y1="139" x2="298.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="301.6" y1="139" x2="301.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="312" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="310.4" y1="119" x2="310.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="313.6" y1="119" x2="313.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="312" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="310.4" y1="139" x2="310.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="313.6" y1="139" x2="313.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="324" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="322.4" y1="119" x2="322.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="325.6" y1="119" x2="325.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="324" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="322.4" y1="139" x2="322.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="325.6" y1="139" x2="325.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="336" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="334.4" y1="119" x2="334.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="337.6" y1="119" x2="337.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="336" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="334.4" y1="139" x2="334.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="337.6" y1="139" x2="337.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="348" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="346.4" y1="119" x2="346.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="349.6" y1="119" x2="349.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="348" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="346.4" y1="139" x2="346.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="349.6" y1="139" x2="349.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="360" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="358.4" y1="119" x2="358.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="361.6" y1="119" x2="361.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="360" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="358.4" y1="139" x2="358.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="361.6" y1="139" x2="361.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="372" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="370.4" y1="119" x2="370.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="373.6" y1="119" x2="373.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="372" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="370.4" y1="139" x2="370.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="373.6" y1="139" x2="373.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="384" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="382.4" y1="119" x2="382.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="385.6" y1="119" x2="385.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="384" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="382.4" y1="139" x2="382.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="385.6" y1="139" x2="385.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="396" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="394.4" y1="119" x2="394.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="397.6" y1="119" x2="397.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="396" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="394.4" y1="139" x2="394.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="397.6" y1="139" x2="397.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="408" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="406.4" y1="119" x2="406.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="409.6" y1="119" x2="409.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="408" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="406.4" y1="139" x2="406.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="409.6" y1="139" x2="409.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="420" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="418.4" y1="119" x2="418.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="421.6" y1="119" x2="421.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="420" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="418.4" y1="139" x2="418.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="421.6" y1="139" x2="421.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="432" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="430.4" y1="119" x2="430.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="433.6" y1="119" x2="433.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="432" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="430.4" y1="139" x2="430.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="433.6" y1="139" x2="433.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="444" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="442.4" y1="119" x2="442.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="445.6" y1="119" x2="445.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="444" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="442.4" y1="139" x2="442.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="445.6" y1="139" x2="445.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="456" cy="115" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="454.4" y1="119" x2="454.4" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="457.6" y1="119" x2="457.6" y2="128" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><circle cx="456" cy="143" r="4.2" fill="#0369A1" opacity="0.72"/><line x1="454.4" y1="139" x2="454.4" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/><line x1="457.6" y1="139" x2="457.6" y2="130" stroke="#94A3B8" stroke-width="1.2" opacity="0.6"/>
+
+  <!-- Fo a-subunit stator channel -->
+  <rect x="198" y="106" width="24" height="46" rx="7" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+  <text x="210" y="132" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" font-weight="700" fill="#0369A1" text-anchor="middle">a</text>
+
+  <!-- Peripheral b2/OSCP Stator -->
+  <path d="M 206,152 C 182,180 182,218 208,236" fill="none" stroke="#0369A1" stroke-width="4" stroke-linecap="round"/>
+  <text x="174" y="210" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" font-weight="700" fill="#0369A1" text-anchor="end">b2/OSCP</text>
+  <text x="174" y="221" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.8" fill="#64748B" text-anchor="end">Stator</text>
+
+  <!-- Clipped Unidirectional Fo c-Ring Rotor -->
+  <g clip-path="url(#m4c-light-cring-clip)">
+    <g class="m4c-light-cring">
+      <rect x="213" y="107" width="11" height="44" rx="4.5" fill="#0F766E" fill-opacity="0.78" stroke="#F8FAFC" stroke-width="1"/><rect x="225" y="107" width="11" height="44" rx="4.5" fill="#047857" fill-opacity="0.78" stroke="#F8FAFC" stroke-width="1"/><rect x="237" y="107" width="11" height="44" rx="4.5" fill="#0F766E" fill-opacity="0.78" stroke="#F8FAFC" stroke-width="1"/><rect x="249" y="107" width="11" height="44" rx="4.5" fill="#047857" fill-opacity="0.78" stroke="#F8FAFC" stroke-width="1"/><rect x="261" y="107" width="11" height="44" rx="4.5" fill="#0F766E" fill-opacity="0.78" stroke="#F8FAFC" stroke-width="1"/><rect x="273" y="107" width="11" height="44" rx="4.5" fill="#047857" fill-opacity="0.78" stroke="#F8FAFC" stroke-width="1"/><rect x="285" y="107" width="11" height="44" rx="4.5" fill="#0F766E" fill-opacity="0.78" stroke="#F8FAFC" stroke-width="1"/>
+    </g>
+  </g>
+  <rect x="224" y="106" width="61" height="46" rx="6" fill="none" stroke="#047857" stroke-width="1.1" stroke-opacity="0.55"/>
+  <text x="255" y="100" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" fill="#047857" text-anchor="middle">Fo c-ring</text>
+
+  <!-- Central Rotating Gamma Stalk -->
+  <rect x="243" y="152" width="12" height="42" rx="4" fill="#B45309" opacity="0.88"/>
+  <text x="263" y="177" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#B45309">γ-shaft</text>
+
+  <!-- F1 Catalytic Head (alpha3 beta3 crown) -->
+  <g class="m4c-light-f1-pulse">
+    <ellipse cx="222" cy="220" rx="18" ry="28" fill="#EDE9FE" stroke="#6D28D9" stroke-width="1.8"/>
+    <ellipse cx="276" cy="220" rx="18" ry="28" fill="#EDE9FE" stroke="#6D28D9" stroke-width="1.8"/>
+    <ellipse cx="249" cy="222" rx="20" ry="30" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <text x="220" y="224" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#6D28D9" text-anchor="middle">α</text>
+    <text x="249" y="225" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="800" fill="#B45309" text-anchor="middle">β</text>
+    <text x="278" y="224" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#6D28D9" text-anchor="middle">α</text>
+  </g>
+  <text x="249" y="266" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="700" fill="#475569" text-anchor="middle">F1 α3β3 Catalytic Head</text>
+
+  <!-- H+ Protons flowing (negative phase begin — never parked at 0,0!) -->
+  <g><circle cx="0" cy="0" r="5.5" fill="#0369A1" filter="url(#m4c-light-softglow)"/><text x="0" y="2.6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7" font-weight="800" fill="#FFFFFF" text-anchor="middle">H+</text><animateMotion dur="3s" begin="-0.00s" repeatCount="indefinite" path="M 192,78 C 198,105 212,115 212,130 C 212,150 198,166 176,184"/></g><g><circle cx="0" cy="0" r="5.5" fill="#0369A1" filter="url(#m4c-light-softglow)"/><text x="0" y="2.6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7" font-weight="800" fill="#FFFFFF" text-anchor="middle">H+</text><animateMotion dur="3s" begin="-0.75s" repeatCount="indefinite" path="M 192,78 C 198,105 212,115 212,130 C 212,150 198,166 176,184"/></g><g><circle cx="0" cy="0" r="5.5" fill="#0369A1" filter="url(#m4c-light-softglow)"/><text x="0" y="2.6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7" font-weight="800" fill="#FFFFFF" text-anchor="middle">H+</text><animateMotion dur="3s" begin="-1.50s" repeatCount="indefinite" path="M 192,78 C 198,105 212,115 212,130 C 212,150 198,166 176,184"/></g><g><circle cx="0" cy="0" r="5.5" fill="#0369A1" filter="url(#m4c-light-softglow)"/><text x="0" y="2.6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7" font-weight="800" fill="#FFFFFF" text-anchor="middle">H+</text><animateMotion dur="3s" begin="-2.25s" repeatCount="indefinite" path="M 192,78 C 198,105 212,115 212,130 C 212,150 198,166 176,184"/></g>
+
+  <!-- ADP + Pi input & Widened ATP Glowing Output -->
+  <text x="310" y="200" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#475569">ADP + Pi →</text>
+  <g transform="translate(302, 226)">
+    <g class="m4c-light-atp-out" filter="url(#m4c-light-glow)">
+      <rect x="0" y="-12" width="56" height="22" rx="11" fill="#B45309" fill-opacity="0.92"/>
+      <text x="28" y="2.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">ATP ⚡</text>
+    </g>
+  </g>
+  <text x="28" y="284" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B">Mitochondrial Matrix (Low H+)</text>
+
+  <!-- ==================== RIGHT CHAMBER: BACTERIOPHAGE T4 ==================== -->
+  <text x="524" y="66" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#047857">BACTERIOPHAGE T4</text>
+  <text x="972" y="66" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B" text-anchor="end">dsDNA Injection • E. coli Host</text>
+
+  <!-- Host Bacterial Membrane -->
+  <circle cx="532" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="532" y1="240" x2="532" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="532" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="544" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="544" y1="240" x2="544" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="544" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="556" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="556" y1="240" x2="556" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="556" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="568" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="568" y1="240" x2="568" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="568" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="580" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="580" y1="240" x2="580" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="580" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="592" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="592" y1="240" x2="592" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="592" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="604" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="604" y1="240" x2="604" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="604" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="616" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="616" y1="240" x2="616" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="616" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="628" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="628" y1="240" x2="628" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="628" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="640" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="640" y1="240" x2="640" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="640" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="652" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="652" y1="240" x2="652" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="652" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="664" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="664" y1="240" x2="664" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="664" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="676" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="676" y1="240" x2="676" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="676" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="688" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="688" y1="240" x2="688" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="688" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="700" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="700" y1="240" x2="700" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="700" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="712" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="712" y1="240" x2="712" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="712" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="724" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="724" y1="240" x2="724" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="724" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="736" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="736" y1="240" x2="736" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="736" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="760" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="760" y1="240" x2="760" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="760" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="772" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="772" y1="240" x2="772" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="772" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="784" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="784" y1="240" x2="784" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="784" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="796" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="796" y1="240" x2="796" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="796" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="808" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="808" y1="240" x2="808" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="808" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="820" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="820" y1="240" x2="820" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="820" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="832" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="832" y1="240" x2="832" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="832" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="844" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="844" y1="240" x2="844" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="844" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="856" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="856" y1="240" x2="856" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="856" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="868" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="868" y1="240" x2="868" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="868" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="880" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="880" y1="240" x2="880" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="880" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="892" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="892" y1="240" x2="892" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="892" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="904" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="904" y1="240" x2="904" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="904" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="916" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="916" y1="240" x2="916" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="916" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="928" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="928" y1="240" x2="928" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="928" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="940" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="940" y1="240" x2="940" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="940" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="952" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="952" y1="240" x2="952" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="952" cy="254" r="3.8" fill="#059669" opacity="0.65"/><circle cx="964" cy="236" r="3.8" fill="#059669" opacity="0.65"/><line x1="964" y1="240" x2="964" y2="252" stroke="#059669" stroke-width="1.3" opacity="0.4"/><circle cx="964" cy="254" r="3.8" fill="#059669" opacity="0.65"/>
+  <text x="968" y="282" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B" text-anchor="end">Host Cytoplasm (E. coli)</text>
+
+  <!-- Rigid Inner Tail Core Tube + Prolate Capsid + Collar (drop seamlessly 21.8px together!) -->
+  <g class="m4c-light-phage-drop">
+    <!-- Inner Tail Core Tube: rests above membrane (y=148..230), plunges into cytoplasm (y=170..252) on contraction! -->
+    <rect x="746" y="148" width="8" height="84" rx="2" fill="#F1F5F9" stroke="#0369A1" stroke-width="1.3"/>
+    <!-- Neck Collar flush with sheath top (y=142..150) -->
+    <rect x="739" y="142" width="22" height="8" rx="3" fill="#B45309" opacity="0.9"/>
+    <!-- Elongated Prolate Icosahedral Capsid (70 x 54 px) -->
+    <g filter="url(#m4c-light-softglow)">
+      <polygon points="750,72 777,89 777,125 750,142 723,125 723,89"
+               fill="#D1FAE5" fill-opacity="0.86" stroke="#047857" stroke-width="2.2"/>
+      <polyline points="723,89 750,107 777,89" fill="none" stroke="#047857" stroke-width="1" opacity="0.55"/>
+      <line x1="750" y1="72" x2="750" y2="107" stroke="#047857" stroke-width="1" opacity="0.55"/>
+      <polyline points="723,125 750,107 777,125" fill="none" stroke="#047857" stroke-width="1" opacity="0.45"/>
+      <!-- Coiled dsDNA inside Capsid -->
+      <path d="M 736,96 C 744,86 762,88 763,100 C 764,112 737,112 739,122 C 741,130 757,130 750,138"
+            fill="none" stroke="#BE123C" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Contractile Helical Tail Sheath (y=150..218 -> contracts smoothly to y=171.8..218 flush with collar!) -->
+  <g class="m4c-light-sheath">
+    <rect x="738" y="150" width="24" height="68" rx="4" fill="#EDE9FE" stroke="#6D28D9" stroke-width="1.6"/>
+    <line x1="739" y1="158" x2="761" y2="158" stroke="#6D28D9" stroke-width="1.3" opacity="0.82"/><line x1="739" y1="166" x2="761" y2="166" stroke="#6D28D9" stroke-width="1.3" opacity="0.82"/><line x1="739" y1="174" x2="761" y2="174" stroke="#6D28D9" stroke-width="1.3" opacity="0.82"/><line x1="739" y1="182" x2="761" y2="182" stroke="#6D28D9" stroke-width="1.3" opacity="0.82"/><line x1="739" y1="190" x2="761" y2="190" stroke="#6D28D9" stroke-width="1.3" opacity="0.82"/><line x1="739" y1="198" x2="761" y2="198" stroke="#6D28D9" stroke-width="1.3" opacity="0.82"/><line x1="739" y1="206" x2="761" y2="206" stroke="#6D28D9" stroke-width="1.3" opacity="0.82"/>
+  </g>
+
+  <!-- Hexagonal Baseplate + Tail Pins -->
+  <polygon points="732,218 768,218 762,228 738,228" fill="#E0F2FE" stroke="#0369A1" stroke-width="1.6"/>
+  <line x1="739" y1="228" x2="739" y2="236" stroke="#0369A1" stroke-width="1.8"/>
+  <line x1="761" y1="228" x2="761" y2="236" stroke="#0369A1" stroke-width="1.8"/>
+
+  <!-- 6 Jointed Tail Fibers Anchored on Membrane Receptors -->
+  <g fill="none" stroke="#0F766E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="735,222 700,192 672,234"/>
+    <polyline points="736,225 710,206 694,234"/>
+    <polyline points="738,227 720,218 712,234"/>
+    <polyline points="765,222 800,192 828,234"/>
+    <polyline points="764,225 790,206 806,234"/>
+    <polyline points="762,227 780,218 788,234"/>
+  </g>
+  <g fill="#B45309">
+    <circle cx="672" cy="235" r="3"/><circle cx="694" cy="235" r="3"/><circle cx="712" cy="235" r="3"/>
+    <circle cx="828" cy="235" r="3"/><circle cx="806" cy="235" r="3"/><circle cx="788" cy="235" r="3"/>
+  </g>
+
+  <!-- Injected Phage dsDNA Streaming through Plunged Core into Host Cytoplasm -->
+  <path d="M 750,160 L 750,256 C 750,270 730,266 726,276 C 722,285 768,287 784,276"
+        fill="none" stroke="#BE123C" stroke-width="2.8" stroke-linecap="round"
+        class="m4c-light-phage-dna" filter="url(#m4c-light-glow)"/>
+
+  <!-- Anatomical Labels -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#475569">
+    <text x="796" y="102" fill="#047857" font-weight="700">Prolate Capsid</text>
+    <text x="796" y="114">(169 kb dsDNA)</text>
+    <text x="794" y="176" fill="#6D28D9" font-weight="700">Contractile Sheath</text>
+    <text x="836" y="218" fill="#0F766E">Tail Fibers</text>
+    <text x="530" y="282" fill="#BE123C" font-weight="700">Injected Phage DNA →</text>
+  </g>
+
+</svg>

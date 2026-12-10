@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="420" viewBox="0 0 500 420" role="img" aria-label="NCBI GenBank Bio Record for Yahtigin">
+  <title>NCBI GenBank Bio Record for Yahtigin</title>
+  <style>
+
+    .m7-dark-cursor {
+      animation: m7-dark-blink 1.1s step-end infinite;
+    }
+    @keyframes m7-dark-blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+    
+  </style>
+  <defs>
+    <linearGradient id="m7-dark-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B14"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="m7-dark-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22FF88"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <filter id="m7-dark-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.0" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="m7-dark-softglow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="498" height="418" rx="16" fill="url(#m7-dark-bg)" stroke="#1E3354" stroke-width="1.5"/>
+
+  <!-- Terminal Header -->
+  <circle cx="24" cy="24" r="5" fill="#FB7185" opacity="0.85"/>
+  <circle cx="40" cy="24" r="5" fill="#FBBF24" opacity="0.85"/>
+  <circle cx="56" cy="24" r="5" fill="#22FF88" opacity="0.85"/>
+  <text x="74" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.6" font-weight="700" fill="#F1F5F9">NCBI GenBank // YAHTIGIN.gb</text>
+  <rect x="410" y="14" width="68" height="18" rx="5" fill="#063621" stroke="#22FF88" stroke-opacity="0.5"/>
+  <text x="444" y="26.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" font-weight="700" fill="#22FF88" text-anchor="middle">INSDC OK</text>
+  <line x1="22" y1="40" x2="478" y2="40" stroke="#1E3354" stroke-width="1"/>
+
+  <!-- Standard INSDC GenBank Flat File Header -->
+  <text x="24" y="60" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#38BDF8">LOCUS</text><text x="110" y="60" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#22FF88" xml:space="preserve">pYAHTIGIN26  5420 bp  DNA  circular  SYN</text>
+  <text x="24" y="76" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#38BDF8">DEFINITION</text><text x="110" y="76" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#F1F5F9">Molecular Biology &amp; Bio-Computational Vector.</text>
+  <text x="24" y="92" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#38BDF8">ACCESSION</text><text x="110" y="92" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#FBBF24">GH_YAHTIGIN</text>
+  <text x="24" y="108" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#38BDF8">VERSION</text><text x="110" y="108" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#FBBF24">GH_YAHTIGIN.2026</text>
+  <text x="24" y="124" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#38BDF8">SOURCE</text><text x="110" y="124" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#A78BFA">synthetic construct (Yahtigin MolBio Lab)</text>
+  <text x="36" y="140" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#38BDF8">ORGANISM</text><text x="110" y="140" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#94A3B8">Wet-Lab Precision x Computational Genomics</text>
+
+  <line x1="24" y1="152" x2="476" y2="152" stroke="#13223A" stroke-width="1"/>
+  <text x="24" y="168" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#38BDF8">FEATURES</text>
+  <text x="134" y="168" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B">Location/Qualifiers (bp synced to Map)</text>
+
+  <text x="36" y="186" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#FBBF24">rep_origin</text><text x="134" y="186" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94A3B8">4340..5060</text>
+  <text x="134" y="201" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B">/note=<tspan fill="#F1F5F9">&quot;ColE1 high-copy origin; T7/lacP 5180..5395&quot;</tspan></text>
+
+  <text x="36" y="221" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#22FF88">CDS</text><text x="134" y="221" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94A3B8">813..1895</text>
+  <text x="134" y="236" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B">/gene=<tspan fill="#F1F5F9">&quot;MolBio (1083 bp = 361 aa, frame-valid)&quot;</tspan></text>
+  <text x="134" y="250" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B">/wet_lab=<tspan fill="#F1F5F9">&quot;PCR, Electrophoresis, Cloning, Microscopy&quot;</tspan></text>
+
+  <text x="36" y="270" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#38BDF8">CDS</text><text x="134" y="270" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94A3B8">2060..3088</text>
+  <text x="134" y="285" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B">/gene=<tspan fill="#F1F5F9">&quot;BioInfo (1029 bp = 343 aa, frame-valid)&quot;</tspan></text>
+  <text x="134" y="299" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B">/tools=<tspan fill="#F1F5F9">&quot;Python, Biopython, R, PDB, Docking&quot;</tspan></text>
+
+  <text x="36" y="319" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#FB7185">misc_feature</text><text x="134" y="319" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94A3B8">80..680</text>
+  <text x="134" y="334" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#64748B">/note=<tspan fill="#F1F5F9">&quot;MCS: EcoRI/BamHI/HindIII/XhoI projects&quot;</tspan></text>
+
+  <line x1="24" y1="346" x2="476" y2="346" stroke="#13223A" stroke-width="1"/>
+  <text x="24" y="362" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#38BDF8">ORIGIN</text>
+  <text x="110" y="362" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#64748B">(60 bp/line standard format • CDS start)</text>
+
+  <text x="42" y="381" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#64748B" text-anchor="end">1</text>
+  <text x="48" y="381" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" font-weight="600" xml:space="preserve"><tspan fill="#22FF88">a</tspan><tspan fill="#FB7185">t</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#FB7185">t</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#22FF88">a</tspan> <tspan fill="#22FF88">a</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#FB7185">t</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#FB7185">t</tspan><tspan fill="#FB7185">t</tspan> <tspan fill="#FB7185">t</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#FB7185">t</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#FB7185">t</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#38BDF8">c</tspan> <tspan fill="#FBBF24">g</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#22FF88">a</tspan> <tspan fill="#FB7185">t</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#FB7185">t</tspan> <tspan fill="#FBBF24">g</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#FB7185">t</tspan><tspan fill="#38BDF8">c</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#22FF88">a</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#FBBF24">g</tspan><tspan fill="#FB7185">t</tspan></text>
+
+  <text x="24" y="403" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#22FF88">//</text>
+  <rect x="44" y="393" width="7" height="12" rx="1" fill="#22FF88" class="m7-dark-cursor"/>
+  <text x="476" y="403" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#64748B" text-anchor="end">GenBank Flat File (.gb)</text>
+
+</svg>

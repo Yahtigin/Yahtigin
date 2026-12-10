@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="420" viewBox="0 0 500 420" role="img" aria-label="Circular Plasmid Map pYAHTIGIN-26">
+  <title>Circular Plasmid Map pYAHTIGIN-26</title>
+  <style>
+
+    .m6-light-scanner {
+      transform-box: view-box;
+      transform-origin: 248.0px 220.0px;
+      animation: m6-light-rot 18s linear infinite;
+    }
+    @keyframes m6-light-rot {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    
+  </style>
+  <defs>
+    <linearGradient id="m6-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="m6-light-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="50%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <filter id="m6-light-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="m6-light-softglow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="498" height="418" rx="16" fill="url(#m6-light-bg)" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="22" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#047857" letter-spacing="0.8">IDENTITY VECTOR // PLASMID MAP</text>
+  <text x="478" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B" text-anchor="end">CIRCULAR dsDNA</text>
+  <line x1="22" y1="40" x2="478" y2="40" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Double-Stranded Backbone Rings -->
+  <circle cx="248.0" cy="220.0" r="105.0" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <circle cx="248.0" cy="220.0" r="99.0" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+  <circle cx="248.0" cy="220.0" r="85.0" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <!-- Rotating Replication Spark -->
+  <g class="m6-light-scanner">
+    <circle cx="248.0" cy="118.0" r="4.2" fill="#047857" filter="url(#m6-light-glow)"/>
+  </g>
+
+  <line x1="248.0" y1="138.0" x2="248.0" y2="130.0" stroke="#64748B" stroke-width="1"/><text x="248.0" y="154.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#64748B" text-anchor="middle">0</text><line x1="292.9" y1="151.4" x2="297.3" y2="144.7" stroke="#64748B" stroke-width="1"/><line x1="323.2" y1="187.2" x2="330.5" y2="184.0" stroke="#64748B" stroke-width="1"/><text x="311.2" y="195.4" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#64748B" text-anchor="middle">1k</text><line x1="328.8" y1="233.7" x2="336.7" y2="235.1" stroke="#64748B" stroke-width="1"/><line x1="308.1" y1="275.8" x2="314.0" y2="281.2" stroke="#64748B" stroke-width="1"/><text x="298.6" y="269.9" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#64748B" text-anchor="middle">2k</text><line x1="267.8" y1="299.6" x2="269.7" y2="307.3" stroke="#64748B" stroke-width="1"/><line x1="220.9" y1="297.4" x2="218.3" y2="305.0" stroke="#64748B" stroke-width="1"/><text x="225.2" y="288.1" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#64748B" text-anchor="middle">3k</text><line x1="183.0" y1="269.9" x2="176.6" y2="274.8" stroke="#64748B" stroke-width="1"/><line x1="166.2" y1="226.2" x2="158.3" y2="226.8" stroke="#64748B" stroke-width="1"/><text x="179.2" y="228.2" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#64748B" text-anchor="middle">4k</text><line x1="176.2" y1="180.4" x2="169.2" y2="176.5" stroke="#64748B" stroke-width="1"/><line x1="209.6" y1="147.5" x2="205.9" y2="140.5" stroke="#64748B" stroke-width="1"/><text x="215.7" y="162.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#64748B" text-anchor="middle">5k</text>
+  <path d="M 219.99,121.92 A 102.00,102.00 0 0 1 245.04,118.04" fill="none" stroke="#0F766E" stroke-width="10" stroke-linecap="butt" opacity="0.9"/><polygon points="255.2,118.3 241.5,109.7 242.5,126.7" fill="#0F766E"/><polyline points="231.2,111.3 228.4,93.5 210.4,93.5" fill="none" stroke="#0F766E" stroke-width="1" opacity="0.72"/><text x="206.4" y="83.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#0F766E" text-anchor="end">T7/lacP</text><text x="206.4" y="94.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#475569" text-anchor="end">Promoter</text><path d="M 330.52,160.05 A 102.00,102.00 0 0 1 330.66,279.76" fill="none" stroke="#047857" stroke-width="10" stroke-linecap="butt" opacity="0.9"/><polygon points="324.3,287.7 339.4,282.0 325.4,272.5" fill="#047857"/><polyline points="358.0,219.9 378.0,219.8 392.0,219.8" fill="none" stroke="#047857" stroke-width="1" opacity="0.72"/><text x="396.0" y="218.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#047857" text-anchor="start">MolBio</text><text x="396.0" y="230.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#475569" text-anchor="start">1083 bp CDS</text><path d="M 317.79,294.39 A 102.00,102.00 0 0 1 204.72,312.36" fill="none" stroke="#0369A1" stroke-width="10" stroke-linecap="butt" opacity="0.9"/><polygon points="195.7,307.6 204.1,321.4 210.9,305.8" fill="#0369A1"/><line x1="265.3" y1="328.6" x2="268.1" y2="346.4" stroke="#0369A1" stroke-width="1" opacity="0.72"/><text x="268.1" y="359.4" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#0369A1" text-anchor="middle">BioInfo</text><text x="268.1" y="370.4" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#475569" text-anchor="middle">1029 bp CDS</text><path d="M 187.28,301.96 A 102.00,102.00 0 0 1 146.61,208.91" fill="none" stroke="#6D28D9" stroke-width="10" stroke-linecap="butt" opacity="0.9"/><polygon points="148.2,198.8 137.8,211.3 154.8,212.6" fill="#6D28D9"/><polyline points="147.2,264.1 128.9,272.1 114.9,272.1" fill="none" stroke="#6D28D9" stroke-width="1" opacity="0.72"/><text x="110.9" y="271.1" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#6D28D9" text-anchor="end">StructBio</text><text x="110.9" y="282.6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#475569" text-anchor="end">900 bp CDS</text><path d="M 151.14,188.03 A 102.00,102.00 0 0 1 206.66,126.75" fill="none" stroke="#B45309" stroke-width="10" stroke-linecap="butt" opacity="0.9"/><polygon points="216.2,123.1 200.2,120.4 207.6,135.7" fill="#B45309"/><polyline points="166.5,146.1 151.7,132.7 137.7,132.7" fill="none" stroke="#B45309" stroke-width="1" opacity="0.72"/><text x="133.7" y="122.7" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#B45309" text-anchor="end">ColE1 ori</text><text x="133.7" y="133.7" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#475569" text-anchor="end">Rep Origin</text>
+  <path d="M 257.45,118.44 A 102.00,102.00 0 0 1 320.33,148.08" fill="none" stroke="#BE123C" stroke-width="8.5" stroke-dasharray="4 2" opacity="0.92"/><polyline points="265.5,113.4 326.0,76.0 342.0,76.0" fill="none" stroke="#BE123C" stroke-width="1.1" opacity="0.85"/><text x="347.0" y="79.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" font-weight="700" fill="#BE123C" text-anchor="start">EcoRI (140)</text><polyline points="286.0,118.9 326.0,92.0 342.0,92.0" fill="none" stroke="#BE123C" stroke-width="1.1" opacity="0.85"/><text x="347.0" y="95.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" font-weight="700" fill="#BE123C" text-anchor="start">BamHI (310)</text><polyline points="305.0,128.3 326.0,108.0 342.0,108.0" fill="none" stroke="#BE123C" stroke-width="1.1" opacity="0.85"/><text x="347.0" y="111.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" font-weight="700" fill="#BE123C" text-anchor="start">HindIII (480)</text><polyline points="319.1,138.7 326.0,124.0 342.0,124.0" fill="none" stroke="#BE123C" stroke-width="1.1" opacity="0.85"/><text x="347.0" y="127.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" font-weight="700" fill="#BE123C" text-anchor="start">XhoI (620)</text>
+
+  <!-- Center Plasmid Title -->
+  <text x="248.0" y="210.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0F172A" text-anchor="middle">pYAHTIGIN-26</text>
+  <text x="248.0" y="228.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#0369A1" text-anchor="middle">5,420 bp</text>
+  <text x="248.0" y="243.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#475569" text-anchor="middle">GC Content: 54.2%</text>
+  <text x="248.0" y="256.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" fill="#047857" text-anchor="middle">High-Copy Expression Vector</text>
+
+  <!-- Footer (well clear of BioInfo bottom label!) -->
+  <text x="22" y="405" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" fill="#64748B">MCS (80–680 bp): Multiple Cloning Site • Synced to YAHTIGIN.gb</text>
+
+</svg>
