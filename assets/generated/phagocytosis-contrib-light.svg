@@ -70,7 +70,7 @@
 
   <!-- Footer Legend -->
   <g transform="translate(28, 228)" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#475569">
-    <text x="0" y="6">Active Days: <tspan fill="#047857" font-weight="700">3</tspan>   •   Longest Streak: <tspan fill="#0369A1" font-weight="700">1d</tspan>   •   Updated: 2026-12-16 00:08 UTC</text>
+    <text x="0" y="6">Active Days: <tspan fill="#047857" font-weight="700">3</tspan>   •   Longest Streak: <tspan fill="#0369A1" font-weight="700">1d</tspan>   •   Updated: 2026-12-16 15:13 UTC</text>
     <g transform="translate(765, -4)">
       <text x="-8" y="9" text-anchor="end" fill="#64748B">Colony Density:</text>
       <rect x="0" y="0" width="11" height="11" rx="2.5" fill="#E2E8F0"/>
