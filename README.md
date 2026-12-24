@@ -211,6 +211,7 @@
 | `#2` | `GGC` | **Gly** (G) — Glycine | [@Yahtigin](https://github.com/Yahtigin) | Flexible glycine hinge for molecular modeling |
 | `#3` | `UAC` | **Tyr** (Y) — Tyrosine | [@Yahtigin](https://github.com/Yahtigin) | Aromatic tyrosine chromophore core |
 | `#4` | `AAA` | **Lys** (K) — Lysine | [@Yahtigin](https://github.com/Yahtigin) | Positively charged lysine DNA-binding motif |
+| `#5` | `GGC` | **Gly** (G) — Glycine | [@Yahtigin](https://github.com/Yahtigin) | Hello from my lab! |
 <!-- COMMUNITY_GENOME:END -->
 
 </details>
