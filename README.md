@@ -150,7 +150,7 @@
 
 <p align="center">
 <!-- PDB_MOTM_LINK:START -->
-<sub>🔬 Latest Featured Structure: **[#324 — Channelrhodopsin](https://pdb101.rcsb.org/motm/324)** (*01 Dec 2026*) via [RCSB PDB-101](https://pdb101.rcsb.org/motm)</sub>
+<sub>🔬 Latest Featured Structure: **[#325 — Amyloids Revisited](https://pdb101.rcsb.org/motm/325)** (*01 Jan 2027*) via [RCSB PDB-101](https://pdb101.rcsb.org/motm)</sub>
 <!-- PDB_MOTM_LINK:END -->
 </p>
 

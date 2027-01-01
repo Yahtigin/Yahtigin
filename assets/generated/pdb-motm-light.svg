@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="235" viewBox="0 0 1000 235" role="img" aria-label="RCSB PDB Molecule of the Month: Channelrhodopsin">
-  <title>RCSB PDB Molecule of the Month: Channelrhodopsin</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="235" viewBox="0 0 1000 235" role="img" aria-label="RCSB PDB Molecule of the Month: Amyloids Revisited">
+  <title>RCSB PDB Molecule of the Month: Amyloids Revisited</title>
   <style>
 
     .m12-light-ribbon {
@@ -54,7 +54,7 @@
   <rect x="1" y="1" width="998" height="233" rx="16" fill="url(#m12-light-bg)" stroke="#CBD5E1" stroke-width="1.5"/>
 
   <text x="28" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#6D28D9" letter-spacing="1">07 // RCSB PDB-101 — MOLECULE OF THE MONTH DISPATCH</text>
-  <text x="972" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#64748B" text-anchor="end">LIVE RSS FEED • SYNCED 2026-12-31 UTC</text>
+  <text x="972" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" fill="#64748B" text-anchor="end">LIVE RSS FEED • SYNCED 2027-01-01 UTC</text>
   <line x1="28" y1="42" x2="972" y2="42" stroke="#CBD5E1" stroke-width="1"/>
 
   <!-- Left Crystallographic Viewport Emblem -->
@@ -71,24 +71,24 @@
     <circle cx="114" cy="132" r="7.5" fill="#B45309" fill-opacity="0.85"/>
     <circle cx="114" cy="132" r="13" fill="none" stroke="#B45309" stroke-width="1.2" stroke-dasharray="2 2"/>
   </g>
-  <text x="112" y="204" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" fill="#0369A1" text-anchor="middle">PDB-101 • MOTM #324</text>
+  <text x="112" y="204" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" font-weight="700" fill="#0369A1" text-anchor="middle">PDB-101 • MOTM #325</text>
 
   <!-- Center Featured Molecule Details (clipped safely to 454px column) -->
   <g transform="translate(218, 62)" clip-path="url(#m12-light-center-clip)">
     <rect x="0" y="0" width="166" height="22" rx="6" fill="#EDE9FE" stroke="#6D28D9" stroke-opacity="0.55"/>
     <text x="83" y="14.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#6D28D9" text-anchor="middle">FEATURED STRUCTURE</text>
-    <text x="180" y="14.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B">Published: 01 Dec 2026</text>
+    <text x="180" y="14.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B">Published: 01 Jan 2027</text>
 
-    <text x="0" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F172A">Channelrhodopsin</text>
-    <text x="0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">Controlling neurons with light</text>
+    <text x="0" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F172A">Amyloids Revisited</text>
+    <text x="0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">Structures of pathological amyloid filaments taken</text><text x="0" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">from patients show that each disease has a unique</text><text x="0" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#475569">molecular fingerprint</text>
 
     <rect x="0" y="128" width="446" height="24" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
     <text x="12" y="143.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" fill="#047857">RCSB Protein Data Bank</text>
-    <text x="434" y="143.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#0369A1" text-anchor="end">https://pdb101.rcsb.org/motm/324</text>
+    <text x="434" y="143.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#0369A1" text-anchor="end">https://pdb101.rcsb.org/motm/325</text>
   </g>
 
   <!-- Right Recent Archive Column -->
   <text x="688" y="70" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" fill="#475569" letter-spacing="0.6">RECENT INSTALLMENTS</text>
-  <rect x="688" y="80" width="282" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/><text x="700" y="95" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#0F172A">#323 Artificial Metalloenzymes</text><text x="700" y="107" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#64748B">01 Nov 2026</text><rect x="688" y="120" width="282" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/><text x="700" y="135" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#0F172A">#322 Celebrating 55 Years of th…</text><text x="700" y="147" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#64748B">01 Oct 2026</text><rect x="688" y="160" width="282" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/><text x="700" y="175" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#0F172A">#321 Biofilms</text><text x="700" y="187" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#64748B">01 Sep 2026</text>
+  <rect x="688" y="80" width="282" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/><text x="700" y="95" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#0F172A">#324 Channelrhodopsin</text><text x="700" y="107" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#64748B">01 Dec 2026</text><rect x="688" y="120" width="282" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/><text x="700" y="135" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#0F172A">#323 Artificial Metalloenzymes</text><text x="700" y="147" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#64748B">01 Nov 2026</text><rect x="688" y="160" width="282" height="32" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/><text x="700" y="175" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" font-weight="700" fill="#0F172A">#322 Celebrating 55 Years of th…</text><text x="700" y="187" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.2" fill="#64748B">01 Oct 2026</text>
 
 </svg>
